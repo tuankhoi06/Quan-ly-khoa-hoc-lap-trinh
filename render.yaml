@@ -1,0 +1,58 @@
+services:
+  - type: web
+    name: codepath-webfinal-api
+    runtime: docker
+    plan: free
+    region: singapore
+    branch: main
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /api/health
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: DB_URL
+        sync: false
+      - key: DB_USERNAME
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRATION
+        value: "86400000"
+      - key: DDL_AUTO
+        value: validate
+      - key: FLYWAY_ENABLED
+        value: "true"
+      - key: DB_POOL_MAX_SIZE
+        value: "3"
+      - key: DB_POOL_MIN_IDLE
+        value: "1"
+      - key: CATALOG_INITIALIZER_ENABLED
+        value: "true"
+      - key: DEMO_DATA_ENABLED
+        value: "true"
+      - key: ADMIN_USERNAME
+        value: admin
+      - key: ADMIN_EMAIL
+        value: admin@example.com
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: DEMO_USER_PASSWORD
+        sync: false
+      - key: CORS_ALLOWED_ORIGINS
+        value: http://localhost:3000,http://127.0.0.1:3000,http://localhost:3001,http://127.0.0.1:3001
+      - key: FRONTEND_URL
+        value: http://localhost:3001
+      - key: GOOGLE_CLIENT_ID
+        value: 823213597481-2lrnqn5pvca34f7ilq8gb9vndqslaj2h.apps.googleusercontent.com
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        value: llama-3.3-70b-versatile
+      - key: APP_LOG_LEVEL
+        value: INFO
+      - key: SECURITY_LOG_LEVEL
+        value: WARN
+      - key: JAVA_TOOL_OPTIONS
+        value: -Xms128m -Xmx384m -XX:+UseSerialGC
