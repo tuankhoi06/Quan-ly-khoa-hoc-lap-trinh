@@ -1,0 +1,33 @@
+spring:
+  datasource:
+    driver-class-name: org.h2.Driver
+    url: jdbc:h2:mem:lms_test;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH
+    username: sa
+    password:
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: create-drop
+    generate-ddl: true
+    show-sql: false
+  flyway:
+    enabled: false
+  mail:
+    host: localhost
+    port: 2525
+
+app:
+  jwtSecret: test-only-secret-with-at-least-thirty-two-bytes
+  jwtExpirationMs: 3600000
+  catalog-initializer-enabled: false
+  demo-data:
+    enabled: false
+  frontend-url: http://localhost:3000
+  cors:
+    allowed-origins: http://localhost:3000
+  groq:
+    api-key:
+  google:
+    client-id:
+  payment:
+    sepay-webhook-api-key:
