@@ -137,10 +137,8 @@ Backend test sử dụng H2 in-memory và không đọc credential Supabase. CI 
 
 ## Tài liệu PROG3005
 
-- [Báo cáo kỹ thuật](docs/PROG3005_REPORT.md)
 - [Ma trận API](docs/API_MATRIX.md)
 - [Checklist bảo mật](docs/SECURITY_CHECKLIST.md)
-- [Báo cáo kiểm thử](docs/TEST_REPORT_PROG3005.md)
 - [Nhật ký sử dụng AI](docs/AI_USAGE.md)
 
 ## Nguồn gốc và liêm chính học thuật
