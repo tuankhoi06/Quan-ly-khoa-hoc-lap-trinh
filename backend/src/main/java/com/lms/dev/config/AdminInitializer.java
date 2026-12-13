@@ -52,7 +52,7 @@ public class AdminInitializer {
                     userRepository,
                     passwordEncoder,
                     "user@gmail.com",
-                    "Nguyễn Văn Học",
+                    "Học viên Demo",
                     defaultUserPassword,
                     UserRole.USER,
                     "Học viên demo"

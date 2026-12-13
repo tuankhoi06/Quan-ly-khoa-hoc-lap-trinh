@@ -29,15 +29,12 @@ OUTPUT_DOCX = DOCS / "Bao-cao-do-an-Cong-nghe-phan-mem-CodePath-LMS.docx"
 
 DIAGRAMS.mkdir(parents=True, exist_ok=True)
 
-INSTRUCTOR = "Nguyễn Việt Hưng"
+INSTRUCTOR = "Giảng viên phụ trách học phần"
 COURSE_SECTION = "CNPM-IT2"
 SUBMISSION_DATE = "25/07/2026"
 MEMBERS = [
-    ("Nguyễn Doãn Huy", "[CẦN CUNG CẤP MSSV]", "Backend Developer"),
-    ("Nguyễn Thanh Hồng", "[CẦN CUNG CẤP MSSV]", "PM/BA/Docs"),
-    ("Vũ Thị Thu Hướng", "[CẦN CUNG CẤP MSSV]", "Frontend Developer"),
-    ("Bùi Quốc Việt", "[CẦN CUNG CẤP MSSV]", "Scrum Master/Jira Manager"),
-    ("Đào Nguyên Anh", "[CẦN CUNG CẤP MSSV]", "QA/Tester, Database/DevOps"),
+    ("Thành viên phụ trách frontend", "[Bổ sung MSSV]", "Frontend Developer"),
+    ("Thành viên phụ trách backend", "[Bổ sung MSSV]", "Backend Developer"),
 ]
 
 NAVY = "#173B57"
@@ -1583,11 +1580,8 @@ def add_chapter_2(r: ReportBuilder):
 
     r.heading("2.2. Phân công nhiệm vụ", 2)
     assignments = [
-        ("Nguyễn Thanh Hồng", "PM/BA/Docs", "Làm rõ phạm vi; xây dựng Product Vision; chia user story; tổng hợp tài liệu; phối hợp chuẩn bị báo cáo và slide."),
-        ("Bùi Quốc Việt", "Scrum Master/Jira Manager", "Tổ chức backlog, Sprint; cập nhật Jira; theo dõi trạng thái và trở ngại; hỗ trợ kiểm tra tiêu chí Done."),
-        ("Nguyễn Doãn Huy", "Backend Developer", "Spring Boot, JWT và phân quyền; API người dùng, khóa học, bài học, tiến độ, quiz, assessment, thanh toán và chứng chỉ."),
-        ("Vũ Thị Thu Hướng", "Frontend Developer", "ReactJS; trang công khai, đăng nhập, khóa học, lớp học, dashboard quản trị, quiz, hồ sơ, chứng chỉ và kết nối API."),
-        ("Đào Nguyên Anh", "QA/Tester, Database/DevOps", "Thiết kế/đối chiếu schema Supabase; lập test case; kiểm thử luồng; hỗ trợ cấu hình Render, Supabase và tổng hợp lỗi."),
+        ("Thành viên phụ trách frontend", "Frontend Developer", "ReactJS; trang công khai, đăng nhập, khóa học, lớp học, dashboard quản trị, quiz, hồ sơ, chứng chỉ và kết nối API."),
+        ("Thành viên phụ trách backend", "Backend Developer", "Spring Boot, JWT và phân quyền; API người dùng, khóa học, bài học, tiến độ, quiz, assessment, thanh toán, database và tích hợp."),
     ]
     r.table(["Thành viên", "Vai trò chính", "Nhiệm vụ"], assignments, [3.5, 3.5, 9.3], 9.8, "Phân công thành viên")
     r.note(

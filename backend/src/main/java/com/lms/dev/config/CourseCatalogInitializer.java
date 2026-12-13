@@ -332,7 +332,7 @@ public class CourseCatalogInitializer {
             return List.of(
                     lesson(1, "Giới thiệu Docker", "Hiểu container, image và lý do Docker hữu ích khi triển khai ứng dụng.", "https://www.youtube.com/watch?v=P1IpryhFeLM", "Học Lập Trình Online", 22),
                     lesson(2, "Docker architecture và concepts", "Nắm kiến trúc Docker client/server, registry, image và container.", "https://www.youtube.com/watch?v=O00nCyGKSQM", "Học Lập Trình Online", 24),
-                    lesson(3, "Tự học Docker siêu tốc", "Ôn nhanh Docker bằng ví dụ thực hành và code mẫu.", "https://www.youtube.com/watch?v=1k8pox8mkxc", "Phạm Huy Hoàng", 11),
+                    lesson(3, "Tự học Docker siêu tốc", "Ôn nhanh Docker bằng ví dụ thực hành và code mẫu.", "https://www.youtube.com/watch?v=1k8pox8mkxc", "Nguồn khóa học", 11),
                     lesson(4, "GitHub Actions CI/CD", "Tạo pipeline CI/CD căn bản với GitHub Actions.", "https://www.youtube.com/watch?v=ZKaDy0mNHGs", "HoleTex", 18)
             );
         }
